@@ -21,3 +21,9 @@ npm run preview
 ```
 
 This site is built with Vite and Tailwind CSS.
+
+## Deploy to GitHub Pages
+
+The `main` branch deploys automatically with GitHub Actions. In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. The first deployment may take a few minutes.
+
+The published site will be available at <https://pal5q1535.github.io/FirstWebsite/>.
